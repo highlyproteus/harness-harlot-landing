@@ -5,8 +5,8 @@
   "key_id": "hh-stable-2026-v2",
   "version": "0.1.27",
   "build": 216,
-  "published_at": "2026-12-01T22:36:29Z",
-  "valid_until": "2026-12-08T22:36:29Z",
+  "published_at": "2026-12-03T03:47:42Z",
+  "valid_until": "2026-12-10T03:47:42Z",
   "platform": "linux",
   "minimum_glibc": "2.35",
   "session_service": {
