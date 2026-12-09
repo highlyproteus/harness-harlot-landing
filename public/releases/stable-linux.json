@@ -12,16 +12,16 @@
       },
       "manifest": {
         "url": "https://harnessharlot.com/releases/stable-v2/manifest-linux-arm64-v2.update.json",
-        "sha256": "f647d60d6c3d8179f788d9a82cb2bab67c5fab9250e37ffc1ee36a45eb7b9160",
+        "sha256": "26943d7329825c5198e65e73e3b5bd050a289396a5a55517ee94fd9349aa5246",
         "size": 824
       },
       "signature": {
         "url": "https://harnessharlot.com/releases/stable-v2/manifest-linux-arm64-v2.update.json.sig",
-        "sha256": "b16f0d8b3a39658bee4fa48ed5b616063a86432e5da4aede3937a0a80f1a29b0",
+        "sha256": "17461c265082f04836c0470826341927381f96a38f4624c7bf4eaf756eb3d62e",
         "size": 89
       },
-      "manifest_published_at": "2026-12-07T15:16:36Z",
-      "manifest_valid_until": "2026-12-14T15:16:36Z"
+      "manifest_published_at": "2026-12-08T15:29:16Z",
+      "manifest_valid_until": "2026-12-15T15:29:16Z"
     },
     "x86_64": {
       "archive": {
@@ -31,16 +31,16 @@
       },
       "manifest": {
         "url": "https://harnessharlot.com/releases/stable-v2/manifest-linux-x86_64-v2.update.json",
-        "sha256": "d5d0106351ed3b45e6de1b15db924e87a68dafd8434e028e071b1cdf32b2c96a",
+        "sha256": "c7495ab700405f8f6bd73ceffca1aced8a9a71622a7530c7619f944399588246",
         "size": 827
       },
       "signature": {
         "url": "https://harnessharlot.com/releases/stable-v2/manifest-linux-x86_64-v2.update.json.sig",
-        "sha256": "f083d33ff96c177c2f42f0b45d70888189b561f4a9590023b01550c4fd243461",
+        "sha256": "f4da2cfa564c57398f9b00f6569298a4d91cc24ba25885e07e04fa162b2b45de",
         "size": 89
       },
-      "manifest_published_at": "2026-12-07T15:16:36Z",
-      "manifest_valid_until": "2026-12-14T15:16:36Z"
+      "manifest_published_at": "2026-12-08T15:29:16Z",
+      "manifest_valid_until": "2026-12-15T15:29:16Z"
     }
   }
 }
