@@ -5,8 +5,8 @@
   "key_id": "hh-stable-2026-v2",
   "version": "0.1.27",
   "build": 216,
-  "published_at": "2026-12-14T20:50:01Z",
-  "valid_until": "2026-12-21T20:50:01Z",
+  "published_at": "2026-12-16T00:21:00Z",
+  "valid_until": "2026-12-23T00:21:00Z",
   "platform": "macos",
   "minimum_macos": "13.0",
   "session_service": {
