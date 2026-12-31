@@ -12,16 +12,16 @@
       },
       "manifest": {
         "url": "https://harnessharlot.com/releases/stable-v2/manifest-macos-community-arm64-v2.update.json",
-        "sha256": "57c8f05783e843c464e63702d8135012c17272409638b81d800c0d4155a00b27",
+        "sha256": "05c3c4474c41df94a3387c2ffde57d593c15e86ca4a2d1934dcf2b96f0bc935c",
         "size": 835
       },
       "signature": {
         "url": "https://harnessharlot.com/releases/stable-v2/manifest-macos-community-arm64-v2.update.json.sig",
-        "sha256": "d23084550ba32382bef619f0650947ebea264d1bba4c56b48156a81e1e07ed5a",
+        "sha256": "2ee44a4b053caf2ab189d4142cda9c7fadb5210b137a002284c4c95ff4c8a943",
         "size": 89
       },
-      "manifest_published_at": "2026-12-30T11:52:06Z",
-      "manifest_valid_until": "2027-01-06T11:52:06Z"
+      "manifest_published_at": "2026-12-31T12:17:27Z",
+      "manifest_valid_until": "2027-01-07T12:17:27Z"
     }
   }
 }
